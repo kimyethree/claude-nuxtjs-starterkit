@@ -1,0 +1,28 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - banner [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "Nuxt Starter" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - button "메뉴 열기" [expanded] [active] [ref=f1e18]
+      - navigation "모바일 메뉴" [ref=f1e25]:
+        - link "홈" [ref=f1e26] [cursor=pointer]:
+          - /url: /
+        - link "소개" [ref=f1e27] [cursor=pointer]:
+          - /url: /about
+    - main [ref=f1e10]:
+      - status [ref=f1e22]: 소개 | Nuxt Starter Kit
+      - generic [ref=f1e11]:
+        - heading "소개" [level=1] [ref=f1e12]
+        - paragraph [ref=f1e13]:
+          - text: 파일 기반 라우팅 예시 페이지입니다.
+          - code [ref=f1e14]: app/pages
+          - text: 폴더에 파일을 추가하면 라우트가 자동으로 생성됩니다.
+        - link "← 홈으로" [ref=f1e15] [cursor=pointer]:
+          - /url: /
+    - contentinfo [ref=f1e16]:
+      - paragraph [ref=f1e17]: © 2026 Nuxt Starter Kit. All rights reserved.
+  - generic [ref=f1e24]:
+    - generic [aria-hidden]:
+      - button:
+        - generic: 인증되지 않음

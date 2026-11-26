@@ -1,0 +1,29 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "Nuxt Starter" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+      - button "메뉴 열기" [ref=f2e7]
+  - main [ref=f2e11]:
+    - generic [ref=f2e12]:
+      - generic [ref=f2e13]:
+        - heading "Nuxt 4 Starter Kit" [level=1] [ref=f2e14]
+        - paragraph [ref=f2e15]: 웹 개발을 빠르게 시작할 수 있는 스타터 킷입니다.
+        - list [ref=f2e16]:
+          - listitem [ref=f2e17]: Nuxt 4
+          - listitem [ref=f2e18]: TypeScript
+          - listitem [ref=f2e19]: Tailwind CSS 4
+          - listitem [ref=f2e20]: ESLint
+          - listitem [ref=f2e21]: Prettier
+      - generic [ref=f2e22]:
+        - heading "카운터 예시 (useCounter)" [level=2] [ref=f2e23]
+        - paragraph [ref=f2e24]: "0"
+        - generic [ref=f2e25]:
+          - button "-1" [ref=f2e26]
+          - button "+1" [ref=f2e27]
+          - button "초기화" [ref=f2e28]
+      - paragraph [ref=f2e29]:
+        - text: "API 상태:"
+        - code [ref=f2e30]: ok
+  - contentinfo [ref=f2e31]:
+    - paragraph [ref=f2e32]: © 2026 Nuxt Starter Kit. All rights reserved.

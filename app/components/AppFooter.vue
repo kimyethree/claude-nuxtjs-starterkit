@@ -1,0 +1,5 @@
+<template>
+  <footer class="border-t border-slate-200 py-6 text-center text-sm text-slate-500">
+    <p>&copy; {{ new Date().getFullYear() }} Nuxt Starter Kit. All rights reserved.</p>
+  </footer>
+</template>
